@@ -1,0 +1,20 @@
+{
+  "schema": "epistemic-forge-archive/index/1",
+  "author": {
+    "name": "Andraž Đurič",
+    "country": "Slovenia"
+  },
+  "blog": "https://epistemicforge.blogspot.com",
+  "snapshots": [
+    {
+      "date": "2026-12-02",
+      "folder": "archives/EpistemicForge_Archive_2026-12-02",
+      "takeout_zip_sha256": "55a04fade6613de55e3dca2e902db7ff8e7fa8fdf8717751bdc83319c69f43d3",
+      "sha256sums_sha256": "6cc4da1ef2f670a5c9c15e39cb31318fad9c62b6733c5a66870091707c12eb5d",
+      "posts_published": 157,
+      "words_published": 605473,
+      "last_published": "2026-12-02T20:53:58.604Z",
+      "timestamp_complete": false
+    }
+  ]
+}

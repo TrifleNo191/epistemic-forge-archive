@@ -1,0 +1,80 @@
+{
+  "author": {
+    "country": "Slovenia",
+    "name": "Andraž Đurič"
+  },
+  "blog": {
+    "blogger_id": "tag:blogger.com,1999:blog-1772110240684732490",
+    "title": "Epistemic Forge",
+    "url": "https://epistemicforge.blogspot.com"
+  },
+  "counts": {
+    "comments": 17,
+    "first_published": "2025-11-05T14:36:00Z",
+    "last_published": "2026-12-02T20:53:58.604Z",
+    "pages_published": 0,
+    "posts_draft": 0,
+    "posts_published": 157,
+    "posts_trashed": 0,
+    "words_published": 605473
+  },
+  "derived": {
+    "index.csv": "one row per published post or page",
+    "note": "Generated from the posts feed by tools/make_snapshot.py; the export is authoritative.",
+    "posts.jsonl": "one JSON object per published post or page: metadata, original HTML, plain text"
+  },
+  "entry_kinds": {
+    "comments_feed: COMMENT/LIVE": 15,
+    "posts_feed: COMMENT/LIVE": 17,
+    "posts_feed: POST/LIVE": 157
+  },
+  "external_image_references": {
+    "by_host": {
+      "blogger.googleusercontent.com": 3
+    },
+    "total": 3
+  },
+  "license": {
+    "code": "MIT",
+    "texts": "CC BY 4.0"
+  },
+  "repository": "https://github.com/TrifleNo191/epistemic-forge-archive",
+  "schema": "epistemic-forge-archive/snapshot/1",
+  "snapshot_date": "2026-12-02",
+  "source": {
+    "byte_for_byte": true,
+    "comments_feed": [
+      "export/Takeout/Blogger/Comments/Epistemic Forge/feed.atom"
+    ],
+    "files_in_zip": 31,
+    "files_published": 29,
+    "posts_feed": "export/Takeout/Blogger/Blogs/Epistemic Forge/feed.atom",
+    "takeout_zip_bytes": 16025259,
+    "takeout_zip_name": "takeout-20261202T220833Z-1-001.zip",
+    "takeout_zip_sha256": "55a04fade6613de55e3dca2e902db7ff8e7fa8fdf8717751bdc83319c69f43d3"
+  },
+  "timestamp": {
+    "covers": "SHA256SUMS.txt",
+    "method": "OpenTimestamps (Bitcoin)",
+    "proof": "SHA256SUMS.txt.ots"
+  },
+  "tool": {
+    "name": "tools/make_snapshot.py",
+    "version": "1.1.0"
+  },
+  "withheld": [
+    {
+      "bytes": 2149,
+      "path": "Takeout/Blogger/Blogs/Epistemic Forge/settings.csv",
+      "reason": "blog settings; contain the author's private email address",
+      "sha256": "406aad30396553f5150b3a2840f3bde005b15d27924a7bf87c4040935ce3c8dd"
+    },
+    {
+      "bytes": 1535,
+      "path": "Takeout/Blogger/Profile/profile.csv",
+      "reason": "Blogger profile; contains the author's private email address",
+      "sha256": "468639d680b52a832787906f038364b9406dd615c247d14495c69e4a7a3c6821"
+    }
+  ],
+  "withheld_note": "These files are kept offline by the author with the complete original zip. Their hashes, and the zip's, are part of this timestamped snapshot."
+}

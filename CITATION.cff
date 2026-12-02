@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you cite this archive, please cite it as below, naming the snapshot you used."
+type: dataset
+title: "Epistemic Forge: Archive of the Corpus"
+abstract: "Dated and timestamped snapshots of the Epistemic Forge blog, a philosophical corpus on epistemology, physicalism, metaethics and the is-ought problem, written by Andraž Đurič from November 2025 onward. Each snapshot holds the complete Blogger export byte for byte, a machine-readable dataset of published posts, SHA-256 checksums and an OpenTimestamps proof."
+authors:
+  - given-names: "Andraž"
+    family-names: "Đurič"
+    country: SI
+repository-code: "https://github.com/TrifleNo191/epistemic-forge-archive"
+url: "https://epistemicforge.blogspot.com"
+license: CC-BY-4.0
+keywords:
+  - Epistemic Forge
+  - philosophy
+  - epistemology
+  - metaethics
+  - physicalism
+  - is-ought problem
+  - existence literacy
+  - archive
+  - OpenTimestamps
