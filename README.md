@@ -9,7 +9,7 @@ The archive keeps everything the export contains: posts, comments, images, the b
 <!-- SNAPSHOTS:START -->
 | Snapshot | Published posts | Words | Last post | Timestamp |
 |---|---:|---:|---|---|
-| [2026-12-02](archives/EpistemicForge_Archive_2026-12-02) | 157 | 605,473 | 2026-12-02 | pending |
+| [2026-12-02](archives/EpistemicForge_Archive_2026-12-02) | 157 | 605,473 | 2026-12-02 | complete |
 <!-- SNAPSHOTS:END -->
 
 The same list, with hashes, is in [`ARCHIVE.json`](ARCHIVE.json).
